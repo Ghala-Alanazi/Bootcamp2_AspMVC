@@ -1,0 +1,6 @@
+@BootCamp_AspAPI_HostAddress = http://localhost:5014
+
+GET {{BootCamp_AspAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
